@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-06T00:34:19.553774+00:00",
+    "generated_at_utc": "2026-12-07T00:28:14.415017+00:00",
     "season": "2026",
     "last_match_round": "第26轮",
     "source": "/home/runner/work/guoan-dashboard-2026/guoan-dashboard-2026/data/dashboard_embed.json"
@@ -8,222 +8,222 @@
   "guoan": {
     "standing": {
       "club_name": "北京国安",
-      "played": 29,
-      "wins": 14,
+      "played": 30,
+      "wins": 15,
       "draws": 10,
       "losses": 5,
-      "goals_for": 55,
+      "goals_for": 58,
       "goals_against": 36,
-      "goal_difference": 19,
-      "match_points": 52,
+      "goal_difference": 22,
+      "match_points": 55,
       "penalty_points": 5,
-      "effective_points": 47,
+      "effective_points": 50,
       "position": 3,
       "all_standings": [
         {
           "club_name": "成都蓉城",
-          "played": 29,
+          "played": 30,
           "wins": 15,
           "draws": 7,
-          "losses": 7,
+          "losses": 8,
           "goals_for": 53,
-          "goals_against": 37,
-          "goal_difference": 16,
+          "goals_against": 38,
+          "goal_difference": 15,
           "match_points": 52,
           "penalty_points": 0,
           "effective_points": 52
         },
         {
           "club_name": "大连英博",
-          "played": 29,
-          "wins": 15,
+          "played": 30,
+          "wins": 16,
           "draws": 4,
           "losses": 10,
-          "goals_for": 45,
+          "goals_for": 49,
           "goals_against": 44,
-          "goal_difference": 1,
-          "match_points": 49,
+          "goal_difference": 5,
+          "match_points": 52,
           "penalty_points": 0,
-          "effective_points": 49
+          "effective_points": 52
         },
         {
           "club_name": "北京国安",
-          "played": 29,
-          "wins": 14,
+          "played": 30,
+          "wins": 15,
           "draws": 10,
           "losses": 5,
-          "goals_for": 55,
+          "goals_for": 58,
           "goals_against": 36,
-          "goal_difference": 19,
-          "match_points": 52,
+          "goal_difference": 22,
+          "match_points": 55,
           "penalty_points": 5,
-          "effective_points": 47
+          "effective_points": 50
         },
         {
           "club_name": "山东泰山",
-          "played": 29,
+          "played": 30,
           "wins": 16,
-          "draws": 4,
+          "draws": 5,
           "losses": 9,
-          "goals_for": 59,
-          "goals_against": 48,
+          "goals_for": 60,
+          "goals_against": 49,
           "goal_difference": 11,
-          "match_points": 52,
+          "match_points": 53,
           "penalty_points": 6,
-          "effective_points": 46
+          "effective_points": 47
+        },
+        {
+          "club_name": "上海海港",
+          "played": 30,
+          "wins": 14,
+          "draws": 8,
+          "losses": 8,
+          "goals_for": 56,
+          "goals_against": 37,
+          "goal_difference": 19,
+          "match_points": 50,
+          "penalty_points": 5,
+          "effective_points": 45
         },
         {
           "club_name": "云南玉昆",
-          "played": 29,
+          "played": 30,
           "wins": 12,
           "draws": 7,
-          "losses": 10,
-          "goals_for": 58,
-          "goals_against": 54,
-          "goal_difference": 4,
+          "losses": 11,
+          "goals_for": 59,
+          "goals_against": 61,
+          "goal_difference": -2,
           "match_points": 43,
           "penalty_points": 0,
           "effective_points": 43
         },
         {
-          "club_name": "上海海港",
-          "played": 29,
-          "wins": 13,
-          "draws": 8,
-          "losses": 8,
-          "goals_for": 52,
-          "goals_against": 35,
+          "club_name": "上海申花",
+          "played": 30,
+          "wins": 15,
+          "draws": 5,
+          "losses": 10,
+          "goals_for": 67,
+          "goals_against": 50,
           "goal_difference": 17,
-          "match_points": 47,
-          "penalty_points": 5,
-          "effective_points": 42
+          "match_points": 50,
+          "penalty_points": 10,
+          "effective_points": 40
         },
         {
           "club_name": "青岛西海岸",
-          "played": 29,
+          "played": 30,
           "wins": 8,
           "draws": 15,
-          "losses": 6,
+          "losses": 7,
           "goals_for": 32,
-          "goals_against": 38,
-          "goal_difference": -6,
+          "goals_against": 42,
+          "goal_difference": -10,
           "match_points": 39,
           "penalty_points": 0,
           "effective_points": 39
         },
         {
-          "club_name": "上海申花",
-          "played": 29,
-          "wins": 14,
-          "draws": 5,
-          "losses": 10,
-          "goals_for": 60,
-          "goals_against": 49,
-          "goal_difference": 11,
-          "match_points": 47,
-          "penalty_points": 10,
-          "effective_points": 37
-        },
-        {
           "club_name": "浙江俱乐部",
-          "played": 29,
+          "played": 30,
           "wins": 12,
           "draws": 6,
-          "losses": 11,
-          "goals_for": 53,
-          "goals_against": 50,
-          "goal_difference": 3,
+          "losses": 12,
+          "goals_for": 55,
+          "goals_against": 54,
+          "goal_difference": 1,
           "match_points": 42,
           "penalty_points": 5,
           "effective_points": 37
         },
         {
           "club_name": "重庆铜梁龙",
-          "played": 29,
+          "played": 30,
           "wins": 8,
-          "draws": 11,
+          "draws": 12,
           "losses": 10,
-          "goals_for": 30,
-          "goals_against": 34,
+          "goals_for": 31,
+          "goals_against": 35,
           "goal_difference": -4,
-          "match_points": 35,
+          "match_points": 36,
           "penalty_points": 0,
-          "effective_points": 35
+          "effective_points": 36
         },
         {
           "club_name": "深圳新鹏城",
-          "played": 29,
+          "played": 30,
           "wins": 9,
-          "draws": 5,
+          "draws": 6,
           "losses": 15,
-          "goals_for": 39,
-          "goals_against": 51,
+          "goals_for": 41,
+          "goals_against": 53,
           "goal_difference": -12,
-          "match_points": 32,
+          "match_points": 33,
           "penalty_points": 0,
-          "effective_points": 32
+          "effective_points": 33
         },
         {
           "club_name": "天津津门虎",
-          "played": 29,
-          "wins": 10,
+          "played": 30,
+          "wins": 11,
           "draws": 8,
           "losses": 11,
-          "goals_for": 39,
+          "goals_for": 40,
           "goals_against": 38,
-          "goal_difference": 1,
-          "match_points": 38,
+          "goal_difference": 2,
+          "match_points": 41,
           "penalty_points": 10,
-          "effective_points": 28
+          "effective_points": 31
         },
         {
           "club_name": "辽宁铁人",
-          "played": 29,
+          "played": 30,
           "wins": 8,
-          "draws": 4,
+          "draws": 5,
           "losses": 17,
-          "goals_for": 41,
-          "goals_against": 57,
+          "goals_for": 42,
+          "goals_against": 58,
           "goal_difference": -16,
-          "match_points": 28,
+          "match_points": 29,
           "penalty_points": 0,
-          "effective_points": 28
+          "effective_points": 29
         },
         {
           "club_name": "河南俱乐部",
-          "played": 29,
+          "played": 30,
           "wins": 8,
-          "draws": 9,
+          "draws": 10,
           "losses": 12,
-          "goals_for": 36,
-          "goals_against": 44,
+          "goals_for": 38,
+          "goals_against": 46,
           "goal_difference": -8,
-          "match_points": 33,
+          "match_points": 34,
           "penalty_points": 6,
-          "effective_points": 27
+          "effective_points": 28
         },
         {
           "club_name": "武汉三镇",
-          "played": 29,
+          "played": 30,
           "wins": 5,
-          "draws": 11,
+          "draws": 12,
           "losses": 13,
-          "goals_for": 44,
-          "goals_against": 56,
+          "goals_for": 45,
+          "goals_against": 57,
           "goal_difference": -12,
-          "match_points": 26,
+          "match_points": 27,
           "penalty_points": 5,
-          "effective_points": 21
+          "effective_points": 22
         },
         {
           "club_name": "青岛海牛",
-          "played": 29,
+          "played": 30,
           "wins": 6,
           "draws": 4,
-          "losses": 19,
+          "losses": 20,
           "goals_for": 36,
-          "goals_against": 61,
-          "goal_difference": -25,
+          "goals_against": 64,
+          "goal_difference": -28,
           "match_points": 22,
           "penalty_points": 7,
           "effective_points": 15
@@ -280,7 +280,7 @@
         "form_before": "",
         "opponent_info": {
           "current_rank": 15,
-          "current_form": "LLLLD",
+          "current_form": "LLLDL",
           "goals_for": 0,
           "goals_against": 0,
           "top_scorers": [],
@@ -308,18 +308,18 @@
               "result": "L"
             },
             {
+              "date": "2026-10-11",
+              "opponent": "辽宁铁人",
+              "is_home": false,
+              "score": "1:1",
+              "result": "D"
+            },
+            {
               "date": "2026-09-18",
               "opponent": "浙江俱乐部",
               "is_home": false,
               "score": "1:4",
               "result": "L"
-            },
-            {
-              "date": "2026-09-12",
-              "opponent": "河南俱乐部",
-              "is_home": true,
-              "score": "1:1",
-              "result": "D"
             }
           ]
         },
@@ -392,7 +392,7 @@
         "form_before": "W",
         "opponent_info": {
           "current_rank": 4,
-          "current_form": "WWWDW",
+          "current_form": "WWWDD",
           "goals_for": 0,
           "goals_against": 0,
           "top_scorers": [],
@@ -420,18 +420,18 @@
               "result": "W"
             },
             {
+              "date": "2026-10-11",
+              "opponent": "重庆铜梁龙",
+              "is_home": false,
+              "score": "1:1",
+              "result": "D"
+            },
+            {
               "date": "2026-09-05",
               "opponent": "深圳新鹏城",
               "is_home": true,
               "score": "1:1",
               "result": "D"
-            },
-            {
-              "date": "2026-08-28",
-              "opponent": "上海申花",
-              "is_home": false,
-              "score": "3:2",
-              "result": "W"
             }
           ]
         },
@@ -509,8 +509,8 @@
         "context_signals": {},
         "form_before": "LW",
         "opponent_info": {
-          "current_rank": 8,
-          "current_form": "WLWWL",
+          "current_rank": 7,
+          "current_form": "WLWWW",
           "goals_for": 0,
           "goals_against": 0,
           "top_scorers": [],
@@ -538,18 +538,18 @@
               "result": "W"
             },
             {
+              "date": "2026-10-10",
+              "opponent": "云南玉昆",
+              "is_home": true,
+              "score": "7:1",
+              "result": "W"
+            },
+            {
               "date": "2026-09-06",
               "opponent": "重庆铜梁龙",
               "is_home": false,
               "score": "3:1",
               "result": "W"
-            },
-            {
-              "date": "2026-08-28",
-              "opponent": "山东泰山",
-              "is_home": true,
-              "score": "2:3",
-              "result": "L"
             }
           ]
         },
@@ -622,7 +622,7 @@
         "form_before": "DLW",
         "opponent_info": {
           "current_rank": 13,
-          "current_form": "LLWLL",
+          "current_form": "LLWDL",
           "goals_for": 0,
           "goals_against": 0,
           "top_scorers": [],
@@ -650,17 +650,17 @@
               "result": "W"
             },
             {
+              "date": "2026-10-11",
+              "opponent": "武汉三镇",
+              "is_home": true,
+              "score": "1:1",
+              "result": "D"
+            },
+            {
               "date": "2026-09-12",
               "opponent": "天津津门虎",
               "is_home": false,
               "score": "0:1",
-              "result": "L"
-            },
-            {
-              "date": "2026-09-06",
-              "opponent": "云南玉昆",
-              "is_home": false,
-              "score": "0:5",
               "result": "L"
             }
           ]
@@ -743,7 +743,7 @@
         "form_before": "LDLW",
         "opponent_info": {
           "current_rank": 1,
-          "current_form": "LLLDW",
+          "current_form": "LLLLD",
           "goals_for": 0,
           "goals_against": 0,
           "top_scorers": [],
@@ -771,18 +771,18 @@
               "result": "L"
             },
             {
+              "date": "2026-10-10",
+              "opponent": "天津津门虎",
+              "is_home": true,
+              "score": "0:1",
+              "result": "L"
+            },
+            {
               "date": "2026-09-06",
               "opponent": "河南俱乐部",
               "is_home": false,
               "score": "0:0",
               "result": "D"
-            },
-            {
-              "date": "2026-08-29",
-              "opponent": "辽宁铁人",
-              "is_home": true,
-              "score": "2:1",
-              "result": "W"
             }
           ]
         },
@@ -843,7 +843,7 @@
         "form_before": "LLDLW",
         "opponent_info": {
           "current_rank": 9,
-          "current_form": "WWLWL",
+          "current_form": "WWLLW",
           "goals_for": 0,
           "goals_against": 0,
           "top_scorers": [],
@@ -871,18 +871,18 @@
               "result": "L"
             },
             {
+              "date": "2026-10-09",
+              "opponent": "上海海港",
+              "is_home": true,
+              "score": "2:4",
+              "result": "L"
+            },
+            {
               "date": "2026-09-18",
               "opponent": "武汉三镇",
               "is_home": true,
               "score": "4:1",
               "result": "W"
-            },
-            {
-              "date": "2026-09-06",
-              "opponent": "天津津门虎",
-              "is_home": false,
-              "score": "1:2",
-              "result": "L"
             }
           ]
         },
@@ -945,7 +945,7 @@
         "form_before": "DLLDL",
         "opponent_info": {
           "current_rank": 11,
-          "current_form": "DWLDL",
+          "current_form": "DWLDD",
           "goals_for": 0,
           "goals_against": 0,
           "top_scorers": [],
@@ -973,18 +973,18 @@
               "result": "L"
             },
             {
+              "date": "2026-10-09",
+              "opponent": "河南俱乐部",
+              "is_home": true,
+              "score": "2:2",
+              "result": "D"
+            },
+            {
               "date": "2026-09-05",
               "opponent": "山东泰山",
               "is_home": false,
               "score": "1:1",
               "result": "D"
-            },
-            {
-              "date": "2026-08-28",
-              "opponent": "上海海港",
-              "is_home": true,
-              "score": "0:1",
-              "result": "L"
             }
           ]
         },
@@ -1097,17 +1097,17 @@
               "result": "W"
             },
             {
-              "date": "2026-09-12",
-              "opponent": "辽宁铁人",
-              "is_home": true,
+              "date": "2026-10-10",
+              "opponent": "成都蓉城",
+              "is_home": false,
               "score": "1:0",
               "result": "W"
             },
             {
-              "date": "2026-09-06",
-              "opponent": "浙江俱乐部",
+              "date": "2026-09-12",
+              "opponent": "辽宁铁人",
               "is_home": true,
-              "score": "2:1",
+              "score": "1:0",
               "result": "W"
             }
           ]
@@ -1177,8 +1177,8 @@
         },
         "form_before": "LWDLL",
         "opponent_info": {
-          "current_rank": 5,
-          "current_form": "WDDWL",
+          "current_rank": 6,
+          "current_form": "WDDLW",
           "goals_for": 0,
           "goals_against": 0,
           "top_scorers": [],
@@ -1206,18 +1206,18 @@
               "result": "D"
             },
             {
+              "date": "2026-10-10",
+              "opponent": "上海申花",
+              "is_home": false,
+              "score": "1:7",
+              "result": "L"
+            },
+            {
               "date": "2026-09-06",
               "opponent": "辽宁铁人",
               "is_home": true,
               "score": "5:0",
               "result": "W"
-            },
-            {
-              "date": "2026-08-29",
-              "opponent": "浙江俱乐部",
-              "is_home": false,
-              "score": "0:6",
-              "result": "L"
             }
           ]
         },
@@ -1311,7 +1311,7 @@
         "form_before": "DLWDL",
         "opponent_info": {
           "current_rank": 2,
-          "current_form": "WWWWD",
+          "current_form": "WWWWW",
           "goals_for": 0,
           "goals_against": 0,
           "top_scorers": [],
@@ -1339,18 +1339,18 @@
               "result": "W"
             },
             {
+              "date": "2026-10-11",
+              "opponent": "青岛西海岸",
+              "is_home": false,
+              "score": "4:0",
+              "result": "W"
+            },
+            {
               "date": "2026-09-05",
               "opponent": "青岛海牛",
               "is_home": true,
               "score": "2:1",
               "result": "W"
-            },
-            {
-              "date": "2026-08-28",
-              "opponent": "北京国安",
-              "is_home": true,
-              "score": "1:1",
-              "result": "D"
             }
           ]
         },
@@ -1436,8 +1436,8 @@
         },
         "form_before": "WDLWD",
         "opponent_info": {
-          "current_rank": 6,
-          "current_form": "WWWDW",
+          "current_rank": 5,
+          "current_form": "WWWWD",
           "goals_for": 0,
           "goals_against": 0,
           "top_scorers": [],
@@ -1465,18 +1465,18 @@
               "result": "W"
             },
             {
+              "date": "2026-10-09",
+              "opponent": "浙江俱乐部",
+              "is_home": false,
+              "score": "4:2",
+              "result": "W"
+            },
+            {
               "date": "2026-09-05",
               "opponent": "北京国安",
               "is_home": true,
               "score": "0:0",
               "result": "D"
-            },
-            {
-              "date": "2026-08-28",
-              "opponent": "深圳新鹏城",
-              "is_home": false,
-              "score": "1:0",
-              "result": "W"
             }
           ]
         },
@@ -1603,17 +1603,17 @@
               "result": "L"
             },
             {
+              "date": "2026-10-09",
+              "opponent": "北京国安",
+              "is_home": true,
+              "score": "0:3",
+              "result": "L"
+            },
+            {
               "date": "2026-09-05",
               "opponent": "大连英博",
               "is_home": false,
               "score": "1:2",
-              "result": "L"
-            },
-            {
-              "date": "2026-08-29",
-              "opponent": "武汉三镇",
-              "is_home": true,
-              "score": "1:5",
               "result": "L"
             }
           ]
@@ -1689,8 +1689,8 @@
         },
         "form_before": "WDWDL",
         "opponent_info": {
-          "current_rank": 7,
-          "current_form": "LDLDD",
+          "current_rank": 8,
+          "current_form": "LDLLD",
           "goals_for": 0,
           "goals_against": 0,
           "top_scorers": [],
@@ -1718,17 +1718,17 @@
               "result": "L"
             },
             {
+              "date": "2026-10-11",
+              "opponent": "大连英博",
+              "is_home": true,
+              "score": "0:4",
+              "result": "L"
+            },
+            {
               "date": "2026-09-05",
               "opponent": "武汉三镇",
               "is_home": false,
               "score": "2:2",
-              "result": "D"
-            },
-            {
-              "date": "2026-08-29",
-              "opponent": "天津津门虎",
-              "is_home": false,
-              "score": "1:1",
               "result": "D"
             }
           ]
@@ -1835,17 +1835,17 @@
               "result": "L"
             },
             {
+              "date": "2026-10-09",
+              "opponent": "深圳新鹏城",
+              "is_home": false,
+              "score": "2:2",
+              "result": "D"
+            },
+            {
               "date": "2026-09-12",
               "opponent": "武汉三镇",
               "is_home": false,
               "score": "1:1",
-              "result": "D"
-            },
-            {
-              "date": "2026-09-06",
-              "opponent": "成都蓉城",
-              "is_home": true,
-              "score": "0:0",
               "result": "D"
             }
           ]
@@ -1931,7 +1931,7 @@
         "form_before": "LDWDW",
         "opponent_info": {
           "current_rank": 10,
-          "current_form": "LWDLD",
+          "current_form": "LWDDL",
           "goals_for": 0,
           "goals_against": 0,
           "top_scorers": [],
@@ -1959,18 +1959,18 @@
               "result": "D"
             },
             {
+              "date": "2026-10-11",
+              "opponent": "山东泰山",
+              "is_home": true,
+              "score": "1:1",
+              "result": "D"
+            },
+            {
               "date": "2026-09-06",
               "opponent": "上海申花",
               "is_home": true,
               "score": "1:3",
               "result": "L"
-            },
-            {
-              "date": "2026-08-29",
-              "opponent": "河南俱乐部",
-              "is_home": false,
-              "score": "1:1",
-              "result": "D"
             }
           ]
         },
@@ -2031,7 +2031,7 @@
         "form_before": "WLDWD",
         "opponent_info": {
           "current_rank": 15,
-          "current_form": "LLLLD",
+          "current_form": "LLLDL",
           "goals_for": 0,
           "goals_against": 0,
           "top_scorers": [],
@@ -2059,18 +2059,18 @@
               "result": "L"
             },
             {
+              "date": "2026-10-11",
+              "opponent": "辽宁铁人",
+              "is_home": false,
+              "score": "1:1",
+              "result": "D"
+            },
+            {
               "date": "2026-09-18",
               "opponent": "浙江俱乐部",
               "is_home": false,
               "score": "1:4",
               "result": "L"
-            },
-            {
-              "date": "2026-09-12",
-              "opponent": "河南俱乐部",
-              "is_home": true,
-              "score": "1:1",
-              "result": "D"
             }
           ]
         },
@@ -2131,7 +2131,7 @@
         "form_before": "WWLDW",
         "opponent_info": {
           "current_rank": 4,
-          "current_form": "WWWDW",
+          "current_form": "WWWDD",
           "goals_for": 0,
           "goals_against": 0,
           "top_scorers": [],
@@ -2159,18 +2159,18 @@
               "result": "W"
             },
             {
+              "date": "2026-10-11",
+              "opponent": "重庆铜梁龙",
+              "is_home": false,
+              "score": "1:1",
+              "result": "D"
+            },
+            {
               "date": "2026-09-05",
               "opponent": "深圳新鹏城",
               "is_home": true,
               "score": "1:1",
               "result": "D"
-            },
-            {
-              "date": "2026-08-28",
-              "opponent": "上海申花",
-              "is_home": false,
-              "score": "3:2",
-              "result": "W"
             }
           ]
         },
@@ -2239,7 +2239,7 @@
         "form_before": "WWWLD",
         "opponent_info": {
           "current_rank": 13,
-          "current_form": "LLWLL",
+          "current_form": "LLWDL",
           "goals_for": 0,
           "goals_against": 0,
           "top_scorers": [],
@@ -2267,17 +2267,17 @@
               "result": "W"
             },
             {
+              "date": "2026-10-11",
+              "opponent": "武汉三镇",
+              "is_home": true,
+              "score": "1:1",
+              "result": "D"
+            },
+            {
               "date": "2026-09-12",
               "opponent": "天津津门虎",
               "is_home": false,
               "score": "0:1",
-              "result": "L"
-            },
-            {
-              "date": "2026-09-06",
-              "opponent": "云南玉昆",
-              "is_home": false,
-              "score": "0:5",
               "result": "L"
             }
           ]
@@ -2359,7 +2359,7 @@
         "form_before": "DWWWL",
         "opponent_info": {
           "current_rank": 1,
-          "current_form": "LLLDW",
+          "current_form": "LLLLD",
           "goals_for": 0,
           "goals_against": 0,
           "top_scorers": [],
@@ -2387,18 +2387,18 @@
               "result": "L"
             },
             {
+              "date": "2026-10-10",
+              "opponent": "天津津门虎",
+              "is_home": true,
+              "score": "0:1",
+              "result": "L"
+            },
+            {
               "date": "2026-09-06",
               "opponent": "河南俱乐部",
               "is_home": false,
               "score": "0:0",
               "result": "D"
-            },
-            {
-              "date": "2026-08-29",
-              "opponent": "辽宁铁人",
-              "is_home": true,
-              "score": "2:1",
-              "result": "W"
             }
           ]
         },
@@ -2467,7 +2467,7 @@
         "form_before": "DDWWW",
         "opponent_info": {
           "current_rank": 9,
-          "current_form": "WWLWL",
+          "current_form": "WWLLW",
           "goals_for": 0,
           "goals_against": 0,
           "top_scorers": [],
@@ -2495,18 +2495,18 @@
               "result": "L"
             },
             {
+              "date": "2026-10-09",
+              "opponent": "上海海港",
+              "is_home": true,
+              "score": "2:4",
+              "result": "L"
+            },
+            {
               "date": "2026-09-18",
               "opponent": "武汉三镇",
               "is_home": true,
               "score": "4:1",
               "result": "W"
-            },
-            {
-              "date": "2026-09-06",
-              "opponent": "天津津门虎",
-              "is_home": false,
-              "score": "1:2",
-              "result": "L"
             }
           ]
         },
@@ -2593,7 +2593,7 @@
         "form_before": "WDDWW",
         "opponent_info": {
           "current_rank": 11,
-          "current_form": "DWLDL",
+          "current_form": "DWLDD",
           "goals_for": 0,
           "goals_against": 0,
           "top_scorers": [],
@@ -2621,18 +2621,18 @@
               "result": "L"
             },
             {
+              "date": "2026-10-09",
+              "opponent": "河南俱乐部",
+              "is_home": true,
+              "score": "2:2",
+              "result": "D"
+            },
+            {
               "date": "2026-09-05",
               "opponent": "山东泰山",
               "is_home": false,
               "score": "1:1",
               "result": "D"
-            },
-            {
-              "date": "2026-08-28",
-              "opponent": "上海海港",
-              "is_home": true,
-              "score": "0:1",
-              "result": "L"
             }
           ]
         },
@@ -2741,17 +2741,17 @@
               "result": "W"
             },
             {
-              "date": "2026-09-12",
-              "opponent": "辽宁铁人",
-              "is_home": true,
+              "date": "2026-10-10",
+              "opponent": "成都蓉城",
+              "is_home": false,
               "score": "1:0",
               "result": "W"
             },
             {
-              "date": "2026-09-06",
-              "opponent": "浙江俱乐部",
+              "date": "2026-09-12",
+              "opponent": "辽宁铁人",
               "is_home": true,
-              "score": "2:1",
+              "score": "1:0",
               "result": "W"
             }
           ]
@@ -2838,8 +2838,8 @@
         },
         "form_before": "WWWDD",
         "opponent_info": {
-          "current_rank": 8,
-          "current_form": "WLWWL",
+          "current_rank": 7,
+          "current_form": "WLWWW",
           "goals_for": 0,
           "goals_against": 0,
           "top_scorers": [],
@@ -2867,18 +2867,18 @@
               "result": "W"
             },
             {
+              "date": "2026-10-10",
+              "opponent": "云南玉昆",
+              "is_home": true,
+              "score": "7:1",
+              "result": "W"
+            },
+            {
               "date": "2026-09-06",
               "opponent": "重庆铜梁龙",
               "is_home": false,
               "score": "3:1",
               "result": "W"
-            },
-            {
-              "date": "2026-08-28",
-              "opponent": "山东泰山",
-              "is_home": true,
-              "score": "2:3",
-              "result": "L"
             }
           ]
         },
@@ -2958,8 +2958,8 @@
         },
         "form_before": "WWWWD",
         "opponent_info": {
-          "current_rank": 5,
-          "current_form": "WDDWL",
+          "current_rank": 6,
+          "current_form": "WDDLW",
           "goals_for": 0,
           "goals_against": 0,
           "top_scorers": [],
@@ -2987,18 +2987,18 @@
               "result": "D"
             },
             {
+              "date": "2026-10-10",
+              "opponent": "上海申花",
+              "is_home": false,
+              "score": "1:7",
+              "result": "L"
+            },
+            {
               "date": "2026-09-06",
               "opponent": "辽宁铁人",
               "is_home": true,
               "score": "5:0",
               "result": "W"
-            },
-            {
-              "date": "2026-08-29",
-              "opponent": "浙江俱乐部",
-              "is_home": false,
-              "score": "0:6",
-              "result": "L"
             }
           ]
         },
@@ -3067,7 +3067,7 @@
         "form_before": "DWWWW",
         "opponent_info": {
           "current_rank": 2,
-          "current_form": "WWWWD",
+          "current_form": "WWWWW",
           "goals_for": 0,
           "goals_against": 0,
           "top_scorers": [],
@@ -3095,18 +3095,18 @@
               "result": "W"
             },
             {
+              "date": "2026-10-11",
+              "opponent": "青岛西海岸",
+              "is_home": false,
+              "score": "4:0",
+              "result": "W"
+            },
+            {
               "date": "2026-09-05",
               "opponent": "青岛海牛",
               "is_home": true,
               "score": "2:1",
               "result": "W"
-            },
-            {
-              "date": "2026-08-28",
-              "opponent": "北京国安",
-              "is_home": true,
-              "score": "1:1",
-              "result": "D"
             }
           ]
         },
@@ -3144,8 +3144,8 @@
         },
         "form_before": "DDWWW",
         "opponent_info": {
-          "current_rank": 6,
-          "current_form": "WWWDW",
+          "current_rank": 5,
+          "current_form": "WWWWD",
           "goals_for": 0,
           "goals_against": 0,
           "top_scorers": [],
@@ -3173,18 +3173,18 @@
               "result": "W"
             },
             {
+              "date": "2026-10-09",
+              "opponent": "浙江俱乐部",
+              "is_home": false,
+              "score": "4:2",
+              "result": "W"
+            },
+            {
               "date": "2026-09-05",
               "opponent": "北京国安",
               "is_home": true,
               "score": "0:0",
               "result": "D"
-            },
-            {
-              "date": "2026-08-28",
-              "opponent": "深圳新鹏城",
-              "is_home": false,
-              "score": "1:0",
-              "result": "W"
             }
           ]
         },
@@ -4850,7 +4850,7 @@
             "form_before": "",
             "opponent_info": {
               "current_rank": 15,
-              "current_form": "LLLLD",
+              "current_form": "LLLDL",
               "goals_for": 0,
               "goals_against": 0,
               "top_scorers": [],
@@ -4878,18 +4878,18 @@
                   "result": "L"
                 },
                 {
+                  "date": "2026-10-11",
+                  "opponent": "辽宁铁人",
+                  "is_home": false,
+                  "score": "1:1",
+                  "result": "D"
+                },
+                {
                   "date": "2026-09-18",
                   "opponent": "浙江俱乐部",
                   "is_home": false,
                   "score": "1:4",
                   "result": "L"
-                },
-                {
-                  "date": "2026-09-12",
-                  "opponent": "河南俱乐部",
-                  "is_home": true,
-                  "score": "1:1",
-                  "result": "D"
                 }
               ]
             },
@@ -4950,7 +4950,7 @@
             "form_before": "WLDWD",
             "opponent_info": {
               "current_rank": 15,
-              "current_form": "LLLLD",
+              "current_form": "LLLDL",
               "goals_for": 0,
               "goals_against": 0,
               "top_scorers": [],
@@ -4978,18 +4978,18 @@
                   "result": "L"
                 },
                 {
+                  "date": "2026-10-11",
+                  "opponent": "辽宁铁人",
+                  "is_home": false,
+                  "score": "1:1",
+                  "result": "D"
+                },
+                {
                   "date": "2026-09-18",
                   "opponent": "浙江俱乐部",
                   "is_home": false,
                   "score": "1:4",
                   "result": "L"
-                },
-                {
-                  "date": "2026-09-12",
-                  "opponent": "河南俱乐部",
-                  "is_home": true,
-                  "score": "1:1",
-                  "result": "D"
                 }
               ]
             },
@@ -5200,17 +5200,17 @@
                   "result": "L"
                 },
                 {
+                  "date": "2026-10-09",
+                  "opponent": "北京国安",
+                  "is_home": true,
+                  "score": "0:3",
+                  "result": "L"
+                },
+                {
                   "date": "2026-09-05",
                   "opponent": "大连英博",
                   "is_home": false,
                   "score": "1:2",
-                  "result": "L"
-                },
-                {
-                  "date": "2026-08-29",
-                  "opponent": "武汉三镇",
-                  "is_home": true,
-                  "score": "1:5",
                   "result": "L"
                 }
               ]
@@ -5368,7 +5368,7 @@
             "form_before": "W",
             "opponent_info": {
               "current_rank": 4,
-              "current_form": "WWWDW",
+              "current_form": "WWWDD",
               "goals_for": 0,
               "goals_against": 0,
               "top_scorers": [],
@@ -5396,18 +5396,18 @@
                   "result": "W"
                 },
                 {
+                  "date": "2026-10-11",
+                  "opponent": "重庆铜梁龙",
+                  "is_home": false,
+                  "score": "1:1",
+                  "result": "D"
+                },
+                {
                   "date": "2026-09-05",
                   "opponent": "深圳新鹏城",
                   "is_home": true,
                   "score": "1:1",
                   "result": "D"
-                },
-                {
-                  "date": "2026-08-28",
-                  "opponent": "上海申花",
-                  "is_home": false,
-                  "score": "3:2",
-                  "result": "W"
                 }
               ]
             },
@@ -5468,7 +5468,7 @@
             "form_before": "WWLDW",
             "opponent_info": {
               "current_rank": 4,
-              "current_form": "WWWDW",
+              "current_form": "WWWDD",
               "goals_for": 0,
               "goals_against": 0,
               "top_scorers": [],
@@ -5496,18 +5496,18 @@
                   "result": "W"
                 },
                 {
+                  "date": "2026-10-11",
+                  "opponent": "重庆铜梁龙",
+                  "is_home": false,
+                  "score": "1:1",
+                  "result": "D"
+                },
+                {
                   "date": "2026-09-05",
                   "opponent": "深圳新鹏城",
                   "is_home": true,
                   "score": "1:1",
                   "result": "D"
-                },
-                {
-                  "date": "2026-08-28",
-                  "opponent": "上海申花",
-                  "is_home": false,
-                  "score": "3:2",
-                  "result": "W"
                 }
               ]
             },
@@ -5697,17 +5697,17 @@
                   "result": "L"
                 },
                 {
+                  "date": "2026-10-09",
+                  "opponent": "深圳新鹏城",
+                  "is_home": false,
+                  "score": "2:2",
+                  "result": "D"
+                },
+                {
                   "date": "2026-09-12",
                   "opponent": "武汉三镇",
                   "is_home": false,
                   "score": "1:1",
-                  "result": "D"
-                },
-                {
-                  "date": "2026-09-06",
-                  "opponent": "成都蓉城",
-                  "is_home": true,
-                  "score": "0:0",
                   "result": "D"
                 }
               ]
@@ -5905,17 +5905,17 @@
                   "result": "W"
                 },
                 {
-                  "date": "2026-09-12",
-                  "opponent": "辽宁铁人",
-                  "is_home": true,
+                  "date": "2026-10-10",
+                  "opponent": "成都蓉城",
+                  "is_home": false,
                   "score": "1:0",
                   "result": "W"
                 },
                 {
-                  "date": "2026-09-06",
-                  "opponent": "浙江俱乐部",
+                  "date": "2026-09-12",
+                  "opponent": "辽宁铁人",
                   "is_home": true,
-                  "score": "2:1",
+                  "score": "1:0",
                   "result": "W"
                 }
               ]
@@ -6025,17 +6025,17 @@
                   "result": "W"
                 },
                 {
-                  "date": "2026-09-12",
-                  "opponent": "辽宁铁人",
-                  "is_home": true,
+                  "date": "2026-10-10",
+                  "opponent": "成都蓉城",
+                  "is_home": false,
                   "score": "1:0",
                   "result": "W"
                 },
                 {
-                  "date": "2026-09-06",
-                  "opponent": "浙江俱乐部",
+                  "date": "2026-09-12",
+                  "opponent": "辽宁铁人",
                   "is_home": true,
-                  "score": "2:1",
+                  "score": "1:0",
                   "result": "W"
                 }
               ]
@@ -6258,8 +6258,8 @@
             "context_signals": {},
             "form_before": "LW",
             "opponent_info": {
-              "current_rank": 8,
-              "current_form": "WLWWL",
+              "current_rank": 7,
+              "current_form": "WLWWW",
               "goals_for": 0,
               "goals_against": 0,
               "top_scorers": [],
@@ -6287,18 +6287,18 @@
                   "result": "W"
                 },
                 {
+                  "date": "2026-10-10",
+                  "opponent": "云南玉昆",
+                  "is_home": true,
+                  "score": "7:1",
+                  "result": "W"
+                },
+                {
                   "date": "2026-09-06",
                   "opponent": "重庆铜梁龙",
                   "is_home": false,
                   "score": "3:1",
                   "result": "W"
-                },
-                {
-                  "date": "2026-08-28",
-                  "opponent": "山东泰山",
-                  "is_home": true,
-                  "score": "2:3",
-                  "result": "L"
                 }
               ]
             },
@@ -6384,8 +6384,8 @@
             },
             "form_before": "WWWDD",
             "opponent_info": {
-              "current_rank": 8,
-              "current_form": "WLWWL",
+              "current_rank": 7,
+              "current_form": "WLWWW",
               "goals_for": 0,
               "goals_against": 0,
               "top_scorers": [],
@@ -6413,18 +6413,18 @@
                   "result": "W"
                 },
                 {
+                  "date": "2026-10-10",
+                  "opponent": "云南玉昆",
+                  "is_home": true,
+                  "score": "7:1",
+                  "result": "W"
+                },
+                {
                   "date": "2026-09-06",
                   "opponent": "重庆铜梁龙",
                   "is_home": false,
                   "score": "3:1",
                   "result": "W"
-                },
-                {
-                  "date": "2026-08-28",
-                  "opponent": "山东泰山",
-                  "is_home": true,
-                  "score": "2:3",
-                  "result": "L"
                 }
               ]
             },
@@ -6629,7 +6629,7 @@
             "form_before": "LLDLW",
             "opponent_info": {
               "current_rank": 9,
-              "current_form": "WWLWL",
+              "current_form": "WWLLW",
               "goals_for": 0,
               "goals_against": 0,
               "top_scorers": [],
@@ -6657,18 +6657,18 @@
                   "result": "L"
                 },
                 {
+                  "date": "2026-10-09",
+                  "opponent": "上海海港",
+                  "is_home": true,
+                  "score": "2:4",
+                  "result": "L"
+                },
+                {
                   "date": "2026-09-18",
                   "opponent": "武汉三镇",
                   "is_home": true,
                   "score": "4:1",
                   "result": "W"
-                },
-                {
-                  "date": "2026-09-06",
-                  "opponent": "天津津门虎",
-                  "is_home": false,
-                  "score": "1:2",
-                  "result": "L"
                 }
               ]
             },
@@ -6737,7 +6737,7 @@
             "form_before": "DDWWW",
             "opponent_info": {
               "current_rank": 9,
-              "current_form": "WWLWL",
+              "current_form": "WWLLW",
               "goals_for": 0,
               "goals_against": 0,
               "top_scorers": [],
@@ -6765,18 +6765,18 @@
                   "result": "L"
                 },
                 {
+                  "date": "2026-10-09",
+                  "opponent": "上海海港",
+                  "is_home": true,
+                  "score": "2:4",
+                  "result": "L"
+                },
+                {
                   "date": "2026-09-18",
                   "opponent": "武汉三镇",
                   "is_home": true,
                   "score": "4:1",
                   "result": "W"
-                },
-                {
-                  "date": "2026-09-06",
-                  "opponent": "天津津门虎",
-                  "is_home": false,
-                  "score": "1:2",
-                  "result": "L"
                 }
               ]
             },
@@ -7066,8 +7066,8 @@
             },
             "form_before": "WDLWD",
             "opponent_info": {
-              "current_rank": 6,
-              "current_form": "WWWDW",
+              "current_rank": 5,
+              "current_form": "WWWWD",
               "goals_for": 0,
               "goals_against": 0,
               "top_scorers": [],
@@ -7095,18 +7095,18 @@
                   "result": "W"
                 },
                 {
+                  "date": "2026-10-09",
+                  "opponent": "浙江俱乐部",
+                  "is_home": false,
+                  "score": "4:2",
+                  "result": "W"
+                },
+                {
                   "date": "2026-09-05",
                   "opponent": "北京国安",
                   "is_home": true,
                   "score": "0:0",
                   "result": "D"
-                },
-                {
-                  "date": "2026-08-28",
-                  "opponent": "深圳新鹏城",
-                  "is_home": false,
-                  "score": "1:0",
-                  "result": "W"
                 }
               ]
             },
@@ -7144,8 +7144,8 @@
             },
             "form_before": "DDWWW",
             "opponent_info": {
-              "current_rank": 6,
-              "current_form": "WWWDW",
+              "current_rank": 5,
+              "current_form": "WWWWD",
               "goals_for": 0,
               "goals_against": 0,
               "top_scorers": [],
@@ -7173,18 +7173,18 @@
                   "result": "W"
                 },
                 {
+                  "date": "2026-10-09",
+                  "opponent": "浙江俱乐部",
+                  "is_home": false,
+                  "score": "4:2",
+                  "result": "W"
+                },
+                {
                   "date": "2026-09-05",
                   "opponent": "北京国安",
                   "is_home": true,
                   "score": "0:0",
                   "result": "D"
-                },
-                {
-                  "date": "2026-08-28",
-                  "opponent": "深圳新鹏城",
-                  "is_home": false,
-                  "score": "1:0",
-                  "result": "W"
                 }
               ]
             },
@@ -7350,7 +7350,7 @@
             "form_before": "LDLW",
             "opponent_info": {
               "current_rank": 1,
-              "current_form": "LLLDW",
+              "current_form": "LLLLD",
               "goals_for": 0,
               "goals_against": 0,
               "top_scorers": [],
@@ -7378,18 +7378,18 @@
                   "result": "L"
                 },
                 {
+                  "date": "2026-10-10",
+                  "opponent": "天津津门虎",
+                  "is_home": true,
+                  "score": "0:1",
+                  "result": "L"
+                },
+                {
                   "date": "2026-09-06",
                   "opponent": "河南俱乐部",
                   "is_home": false,
                   "score": "0:0",
                   "result": "D"
-                },
-                {
-                  "date": "2026-08-29",
-                  "opponent": "辽宁铁人",
-                  "is_home": true,
-                  "score": "2:1",
-                  "result": "W"
                 }
               ]
             },
@@ -7470,7 +7470,7 @@
             "form_before": "DWWWL",
             "opponent_info": {
               "current_rank": 1,
-              "current_form": "LLLDW",
+              "current_form": "LLLLD",
               "goals_for": 0,
               "goals_against": 0,
               "top_scorers": [],
@@ -7498,18 +7498,18 @@
                   "result": "L"
                 },
                 {
+                  "date": "2026-10-10",
+                  "opponent": "天津津门虎",
+                  "is_home": true,
+                  "score": "0:1",
+                  "result": "L"
+                },
+                {
                   "date": "2026-09-06",
                   "opponent": "河南俱乐部",
                   "is_home": false,
                   "score": "0:0",
                   "result": "D"
-                },
-                {
-                  "date": "2026-08-29",
-                  "opponent": "辽宁铁人",
-                  "is_home": true,
-                  "score": "2:1",
-                  "result": "W"
                 }
               ]
             },
@@ -7668,7 +7668,7 @@
             "form_before": "DLLDL",
             "opponent_info": {
               "current_rank": 11,
-              "current_form": "DWLDL",
+              "current_form": "DWLDD",
               "goals_for": 0,
               "goals_against": 0,
               "top_scorers": [],
@@ -7696,18 +7696,18 @@
                   "result": "L"
                 },
                 {
+                  "date": "2026-10-09",
+                  "opponent": "河南俱乐部",
+                  "is_home": true,
+                  "score": "2:2",
+                  "result": "D"
+                },
+                {
                   "date": "2026-09-05",
                   "opponent": "山东泰山",
                   "is_home": false,
                   "score": "1:1",
                   "result": "D"
-                },
-                {
-                  "date": "2026-08-28",
-                  "opponent": "上海海港",
-                  "is_home": true,
-                  "score": "0:1",
-                  "result": "L"
                 }
               ]
             },
@@ -7794,7 +7794,7 @@
             "form_before": "WDDWW",
             "opponent_info": {
               "current_rank": 11,
-              "current_form": "DWLDL",
+              "current_form": "DWLDD",
               "goals_for": 0,
               "goals_against": 0,
               "top_scorers": [],
@@ -7822,18 +7822,18 @@
                   "result": "L"
                 },
                 {
+                  "date": "2026-10-09",
+                  "opponent": "河南俱乐部",
+                  "is_home": true,
+                  "score": "2:2",
+                  "result": "D"
+                },
+                {
                   "date": "2026-09-05",
                   "opponent": "山东泰山",
                   "is_home": false,
                   "score": "1:1",
                   "result": "D"
-                },
-                {
-                  "date": "2026-08-28",
-                  "opponent": "上海海港",
-                  "is_home": true,
-                  "score": "0:1",
-                  "result": "L"
                 }
               ]
             },
@@ -7968,8 +7968,8 @@
             },
             "form_before": "WDWDL",
             "opponent_info": {
-              "current_rank": 7,
-              "current_form": "LDLDD",
+              "current_rank": 8,
+              "current_form": "LDLLD",
               "goals_for": 0,
               "goals_against": 0,
               "top_scorers": [],
@@ -7997,17 +7997,17 @@
                   "result": "L"
                 },
                 {
+                  "date": "2026-10-11",
+                  "opponent": "大连英博",
+                  "is_home": true,
+                  "score": "0:4",
+                  "result": "L"
+                },
+                {
                   "date": "2026-09-05",
                   "opponent": "武汉三镇",
                   "is_home": false,
                   "score": "2:2",
-                  "result": "D"
-                },
-                {
-                  "date": "2026-08-29",
-                  "opponent": "天津津门虎",
-                  "is_home": false,
-                  "score": "1:1",
                   "result": "D"
                 }
               ]
@@ -8113,8 +8113,8 @@
             },
             "form_before": "LWDLL",
             "opponent_info": {
-              "current_rank": 5,
-              "current_form": "WDDWL",
+              "current_rank": 6,
+              "current_form": "WDDLW",
               "goals_for": 0,
               "goals_against": 0,
               "top_scorers": [],
@@ -8142,18 +8142,18 @@
                   "result": "D"
                 },
                 {
+                  "date": "2026-10-10",
+                  "opponent": "上海申花",
+                  "is_home": false,
+                  "score": "1:7",
+                  "result": "L"
+                },
+                {
                   "date": "2026-09-06",
                   "opponent": "辽宁铁人",
                   "is_home": true,
                   "score": "5:0",
                   "result": "W"
-                },
-                {
-                  "date": "2026-08-29",
-                  "opponent": "浙江俱乐部",
-                  "is_home": false,
-                  "score": "0:6",
-                  "result": "L"
                 }
               ]
             },
@@ -8233,8 +8233,8 @@
             },
             "form_before": "WWWWD",
             "opponent_info": {
-              "current_rank": 5,
-              "current_form": "WDDWL",
+              "current_rank": 6,
+              "current_form": "WDDLW",
               "goals_for": 0,
               "goals_against": 0,
               "top_scorers": [],
@@ -8262,18 +8262,18 @@
                   "result": "D"
                 },
                 {
+                  "date": "2026-10-10",
+                  "opponent": "上海申花",
+                  "is_home": false,
+                  "score": "1:7",
+                  "result": "L"
+                },
+                {
                   "date": "2026-09-06",
                   "opponent": "辽宁铁人",
                   "is_home": true,
                   "score": "5:0",
                   "result": "W"
-                },
-                {
-                  "date": "2026-08-29",
-                  "opponent": "浙江俱乐部",
-                  "is_home": false,
-                  "score": "0:6",
-                  "result": "L"
                 }
               ]
             },
@@ -8403,7 +8403,7 @@
             "form_before": "DLWDL",
             "opponent_info": {
               "current_rank": 2,
-              "current_form": "WWWWD",
+              "current_form": "WWWWW",
               "goals_for": 0,
               "goals_against": 0,
               "top_scorers": [],
@@ -8431,18 +8431,18 @@
                   "result": "W"
                 },
                 {
+                  "date": "2026-10-11",
+                  "opponent": "青岛西海岸",
+                  "is_home": false,
+                  "score": "4:0",
+                  "result": "W"
+                },
+                {
                   "date": "2026-09-05",
                   "opponent": "青岛海牛",
                   "is_home": true,
                   "score": "2:1",
                   "result": "W"
-                },
-                {
-                  "date": "2026-08-28",
-                  "opponent": "北京国安",
-                  "is_home": true,
-                  "score": "1:1",
-                  "result": "D"
                 }
               ]
             },
@@ -8511,7 +8511,7 @@
             "form_before": "DWWWW",
             "opponent_info": {
               "current_rank": 2,
-              "current_form": "WWWWD",
+              "current_form": "WWWWW",
               "goals_for": 0,
               "goals_against": 0,
               "top_scorers": [],
@@ -8539,18 +8539,18 @@
                   "result": "W"
                 },
                 {
+                  "date": "2026-10-11",
+                  "opponent": "青岛西海岸",
+                  "is_home": false,
+                  "score": "4:0",
+                  "result": "W"
+                },
+                {
                   "date": "2026-09-05",
                   "opponent": "青岛海牛",
                   "is_home": true,
                   "score": "2:1",
                   "result": "W"
-                },
-                {
-                  "date": "2026-08-28",
-                  "opponent": "北京国安",
-                  "is_home": true,
-                  "score": "1:1",
-                  "result": "D"
                 }
               ]
             },
@@ -8635,7 +8635,7 @@
             "form_before": "DLW",
             "opponent_info": {
               "current_rank": 13,
-              "current_form": "LLWLL",
+              "current_form": "LLWDL",
               "goals_for": 0,
               "goals_against": 0,
               "top_scorers": [],
@@ -8663,17 +8663,17 @@
                   "result": "W"
                 },
                 {
+                  "date": "2026-10-11",
+                  "opponent": "武汉三镇",
+                  "is_home": true,
+                  "score": "1:1",
+                  "result": "D"
+                },
+                {
                   "date": "2026-09-12",
                   "opponent": "天津津门虎",
                   "is_home": false,
                   "score": "0:1",
-                  "result": "L"
-                },
-                {
-                  "date": "2026-09-06",
-                  "opponent": "云南玉昆",
-                  "is_home": false,
-                  "score": "0:5",
                   "result": "L"
                 }
               ]
@@ -8743,7 +8743,7 @@
             "form_before": "WWWLD",
             "opponent_info": {
               "current_rank": 13,
-              "current_form": "LLWLL",
+              "current_form": "LLWDL",
               "goals_for": 0,
               "goals_against": 0,
               "top_scorers": [],
@@ -8771,17 +8771,17 @@
                   "result": "W"
                 },
                 {
+                  "date": "2026-10-11",
+                  "opponent": "武汉三镇",
+                  "is_home": true,
+                  "score": "1:1",
+                  "result": "D"
+                },
+                {
                   "date": "2026-09-12",
                   "opponent": "天津津门虎",
                   "is_home": false,
                   "score": "0:1",
-                  "result": "L"
-                },
-                {
-                  "date": "2026-09-06",
-                  "opponent": "云南玉昆",
-                  "is_home": false,
-                  "score": "0:5",
                   "result": "L"
                 }
               ]
@@ -8879,7 +8879,7 @@
             "form_before": "LDWDW",
             "opponent_info": {
               "current_rank": 10,
-              "current_form": "LWDLD",
+              "current_form": "LWDDL",
               "goals_for": 0,
               "goals_against": 0,
               "top_scorers": [],
@@ -8907,18 +8907,18 @@
                   "result": "D"
                 },
                 {
+                  "date": "2026-10-11",
+                  "opponent": "山东泰山",
+                  "is_home": true,
+                  "score": "1:1",
+                  "result": "D"
+                },
+                {
                   "date": "2026-09-06",
                   "opponent": "上海申花",
                   "is_home": true,
                   "score": "1:3",
                   "result": "L"
-                },
-                {
-                  "date": "2026-08-29",
-                  "opponent": "河南俱乐部",
-                  "is_home": false,
-                  "score": "1:1",
-                  "result": "D"
                 }
               ]
             },
